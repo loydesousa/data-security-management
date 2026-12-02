@@ -1,10 +1,7 @@
-# Database Building
+# Anonimização de Dados Sensíveis e Persistência no Banco de Dados
 -- About:
-Nesse projeto vamos gerenciar um banco de dados com Python, por meio dessa stack vamos estar enviando dados de uma API do BRASILAPI para alimentar o database e comandos SQL para gerenciar esse banco de dados.
+A segurança dos dados se tornou um tema muito importante hoje em dia, principalmente com o avanço da tecnologia e das inteligências artificiais, com isso vejo que criar um script que garanta que dados sensíveis sejam mascarados e protegidos na transferência de informações para dentro do banco de dados é essencial.
 
--- How to run?
-Para a execução desse teste recomendo que seja baixado o Visual Studio Code, sua IDE preferida ou Ferramentas online como Google Colab para a execução dos códigos em Python e para a execução dos códigos em SQL (aqui para fins de aprendizado usaremos a biblioteca sqlite3 para criação e gerenciamento do banco de dados criado).
+->Nesse projeto, quero montar um script em Python que envia informações para um banco de dados e mantém as informações sensíveis anônimas. Aonde eu consiga obter e tratar dados que venham de uma API, mascarar eles para que as informações possam chegar de uma forma segura ao banco de dados e estejam acessíveis unicamente a pessoas que tenham liberdade para ter acesso a esses dados.
 
--- Clone o repositório em sua máquina para melhor observação dos códigos. 
-
--- API utilizada para esse projeto nos retorna os dados diretos sem paginação, algo comum em algo api com a arquitetura REST, vamos trabalhar com as corretoras brasileiras, pois um mundo das finanças nos ensina muito sobre uma análise precisa e atenta dos dados.
+-> Para isso, vou usar Python e suas respectivas bibliotecas com pandas, requests, sqlite3, dentre outras que deixaria descritas no README do projeto no meu perfil do github.
